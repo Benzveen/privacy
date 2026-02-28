@@ -1,0 +1,504 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy – Aura AI Companion</title>
+  <style>
+    :root {
+      --primary:   #0DB9F2;
+      --bg:        #050A0C;
+      --surface:   #0D1A1F;
+      --border:    rgba(13, 185, 242, 0.18);
+      --text:      #E8F4F8;
+      --muted:     rgba(232, 244, 248, 0.6);
+      --danger:    #FF5252;
+      --radius:    14px;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.75;
+      padding: 0 16px 80px;
+    }
+
+    /* ── Hero ── */
+    .hero {
+      max-width: 760px;
+      margin: 0 auto;
+      padding: 56px 0 32px;
+      text-align: center;
+    }
+    .hero .logo { font-size: 52px; margin-bottom: 12px; }
+    .hero h1 {
+      font-size: clamp(26px, 5vw, 40px);
+      font-weight: 800;
+      background: linear-gradient(135deg, var(--primary), #7DF9FF);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+      margin-bottom: 8px;
+    }
+    .hero .subtitle {
+      color: var(--muted);
+      font-size: 15px;
+      margin-bottom: 24px;
+    }
+    .badge {
+      display: inline-block;
+      background: rgba(13, 185, 242, 0.12);
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      padding: 5px 16px;
+      font-size: 13px;
+      color: var(--primary);
+      font-weight: 600;
+    }
+
+    /* ── Layout ── */
+    .container {
+      max-width: 760px;
+      margin: 0 auto;
+    }
+
+    /* ── Cards ── */
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 28px 32px;
+      margin-bottom: 20px;
+    }
+    .card h2 {
+      font-size: 18px;
+      font-weight: 700;
+      color: var(--primary);
+      margin-bottom: 14px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .card h2 .icon { font-size: 20px; }
+    .card p, .card li { font-size: 15px; color: var(--text); opacity: 0.88; }
+    .card ul, .card ol { padding-left: 20px; }
+    .card li { margin-bottom: 6px; }
+    .card p + p { margin-top: 10px; }
+    .card p + ul, .card p + ol { margin-top: 10px; }
+
+    /* ── Highlight box ── */
+    .highlight {
+      background: rgba(13, 185, 242, 0.07);
+      border-left: 3px solid var(--primary);
+      border-radius: 0 8px 8px 0;
+      padding: 12px 18px;
+      margin: 14px 0;
+      font-size: 14px;
+    }
+
+    /* ── Warning box ── */
+    .warning {
+      background: rgba(255, 82, 82, 0.08);
+      border-left: 3px solid var(--danger);
+      border-radius: 0 8px 8px 0;
+      padding: 12px 18px;
+      margin: 14px 0;
+      font-size: 14px;
+      color: #FFAAAA;
+    }
+
+    /* ── Data table ── */
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 14px;
+      margin-top: 14px;
+    }
+    th {
+      background: rgba(13, 185, 242, 0.1);
+      color: var(--primary);
+      text-align: left;
+      padding: 10px 14px;
+      font-weight: 700;
+    }
+    td { padding: 9px 14px; color: var(--text); opacity: 0.85; vertical-align: top; }
+    tr:nth-child(even) td { background: rgba(255,255,255,0.03); }
+    th:first-child, td:first-child { border-radius: 4px 0 0 4px; }
+
+    /* ── Contact ── */
+    .contact-link {
+      color: var(--primary);
+      text-decoration: none;
+      font-weight: 600;
+    }
+    .contact-link:hover { text-decoration: underline; }
+
+    /* ── Footer ── */
+    footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 13px;
+      margin-top: 48px;
+      padding-top: 24px;
+      border-top: 1px solid var(--border);
+    }
+
+    @media (max-width: 520px) {
+      .card { padding: 20px 18px; }
+      table { font-size: 13px; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ── Hero ── -->
+  <div class="hero">
+    <div class="logo">✨</div>
+    <h1>Privacy Policy</h1>
+    <p class="subtitle">Aura – AI Companion for All Ages</p>
+    <span class="badge">Effective Date: 28 February 2026</span>
+  </div>
+
+  <div class="container">
+
+    <!-- 1. Introduction -->
+    <div class="card">
+      <h2><span class="icon">👋</span> 1. Introduction</h2>
+      <p>
+        Welcome to <strong>Aura</strong> ("App", "we", "us", or "our"), an AI companion designed
+        for users of all ages (18 and above), as well as families who choose to use it with
+        younger children under active parental supervision. Aura is developed and operated by
+        <strong>Benzveen Connative</strong> ("Developer").
+      </p>
+      <p>
+        We take your privacy seriously. This Privacy Policy explains what information we collect,
+        how we use it, how we protect it, and the rights you have as a user.
+      </p>
+      <div class="highlight">
+        Aura requires users to be <strong>18 years of age or older</strong>. If the app is used
+        with a child, a parent or guardian must set up and supervise the experience. All sensitive
+        settings and AI configuration are locked behind a Guardian PIN or biometric verification.
+      </div>
+      <p>
+        By downloading or using Aura, you agree to this Privacy Policy. If you are setting up the
+        app on behalf of a child, you agree on behalf of yourself and your child.
+      </p>
+    </div>
+
+    <!-- 2. Information We Collect -->
+    <div class="card">
+      <h2><span class="icon">📋</span> 2. Information We Collect</h2>
+
+      <table>
+        <thead>
+          <tr>
+            <th>Category</th>
+            <th>What is collected</th>
+            <th>Where it is stored</th>
+            <th>Purpose</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>User / Guardian Profile</strong></td>
+            <td>Name, age, Google Account e-mail (optional, for cloud backup)</td>
+            <td>On-device (encrypted) + Firebase Firestore (if signed in)</td>
+            <td>Account identity, cloud sync</td>
+          </tr>
+          <tr>
+            <td><strong>Companion Profile</strong></td>
+            <td>First name, age of the companion (child or self) — <em>no surname, no photo</em></td>
+            <td>On-device (encrypted)</td>
+            <td>Personalise AI responses</td>
+          </tr>
+          <tr>
+            <td><strong>Voice Input</strong></td>
+            <td>Audio captured during sessions via Android SpeechRecogniser, converted to text on-device</td>
+            <td>Text only — never stored as audio</td>
+            <td>Conversational AI</td>
+          </tr>
+          <tr>
+            <td><strong>Session Data</strong></td>
+            <td>Duration, topic, emotion counts (aggregated), session summary</td>
+            <td>On-device (encrypted)</td>
+            <td>Guardian insights dashboard</td>
+          </tr>
+          <tr>
+            <td><strong>Learning Progress</strong></td>
+            <td>Skill XP, levels, focus areas (e.g. "math.addition"), quiz attempt UUIDs</td>
+            <td>On-device (encrypted)</td>
+            <td>Adaptive learning system</td>
+          </tr>
+          <tr>
+            <td><strong>Memory Facts</strong></td>
+            <td>Facts you or your child share with Aura (e.g. favourite colour) — user can view &amp; delete any time</td>
+            <td>On-device (encrypted)</td>
+            <td>Contextual personalisation</td>
+          </tr>
+          <tr>
+            <td><strong>Generated Images</strong></td>
+            <td>AI-generated artwork saved to app-private storage</td>
+            <td>On-device only</td>
+            <td>Art gallery feature</td>
+          </tr>
+          <tr>
+            <td><strong>Safety Events</strong></td>
+            <td>Safety filter trigger category only (e.g. "inappropriate_language") — <em>no raw text</em></td>
+            <td>On-device (encrypted)</td>
+            <td>Guardian safety log</td>
+          </tr>
+          <tr>
+            <td><strong>Usage Metrics</strong></td>
+            <td>Daily screen-time, session count — aggregated, not content-linked</td>
+            <td>On-device (encrypted)</td>
+            <td>Screen-time controls</td>
+          </tr>
+          <tr>
+            <td><strong>Firebase Analytics</strong></td>
+            <td>Crash reports, app-open events (anonymous)</td>
+            <td>Google Firebase servers</td>
+            <td>App stability &amp; improvement</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <div class="warning">
+        We do <strong>not</strong> collect: full name, address, phone number, photos of users,
+        school name, precise location, or any biometric data (face images are processed entirely
+        on-device and discarded immediately).
+      </div>
+    </div>
+
+    <!-- 3. How We Use Information -->
+    <div class="card">
+      <h2><span class="icon">🎯</span> 3. How We Use Information</h2>
+      <ul>
+        <li>Provide and improve the Aura AI companion experience.</li>
+        <li>Personalise responses and learning content for each user.</li>
+        <li>Give users and guardians meaningful insights about their sessions.</li>
+        <li>Enforce screen-time limits and safety filters when configured.</li>
+        <li>Sync data to your Firebase account (only when you explicitly enable cloud backup).</li>
+        <li>Diagnose crashes and app errors to improve stability.</li>
+      </ul>
+      <div class="highlight">
+        We <strong>never</strong> use your data for advertising, behavioural profiling, or sell it
+        to any third party.
+      </div>
+    </div>
+
+    <!-- 4. AI & Gemini API -->
+    <div class="card">
+      <h2><span class="icon">🤖</span> 4. AI Processing (Gemini API)</h2>
+      <p>
+        Aura uses <strong>Google's Gemini API</strong> (via Firebase AI SDK) to generate
+        conversational responses. Before any text is sent to Gemini:
+      </p>
+      <ul>
+        <li><strong>Input Filter</strong> — an on-device safety filter scans and blocks harmful content.</li>
+        <li><strong>Persona Lock</strong> — every Gemini request includes a locked age-appropriate system prompt.</li>
+        <li><strong>Output Moderator</strong> — Gemini responses are validated before being shown to the user.</li>
+      </ul>
+      <p>
+        Text sent to Gemini is subject to
+        <a class="contact-link" href="https://policies.google.com/privacy" target="_blank" rel="noopener">
+          Google's Privacy Policy
+        </a>. We minimise the context sent — session history is capped at 10 recent turns and contains
+        no personally identifiable information.
+      </p>
+      <div class="highlight">
+        No raw voice audio is ever sent to Gemini or any external server.
+      </div>
+    </div>
+
+    <!-- 5. Data Storage & Security -->
+    <div class="card">
+      <h2><span class="icon">🔐</span> 5. Data Storage &amp; Security</h2>
+      <p>
+        All data stored on the device is encrypted using <strong>SQLCipher</strong>
+        (AES-256 encryption at rest). The encryption key is derived from the device's secure
+        hardware-backed keystore.
+      </p>
+      <p>
+        Cloud backup (Firebase Firestore) is <strong>optional</strong> and requires explicit
+        guardian sign-in with a Google Account. Data in Firestore is encrypted in transit (TLS)
+        and at rest by Google's infrastructure.
+      </p>
+      <p>
+        The Guardian Dashboard is protected by a 4-digit PIN and/or biometric authentication,
+        preventing unauthorised access to settings, safety logs, and profile management.
+      </p>
+    </div>
+
+    <!-- 6. Age Requirements & Minor Protection -->
+    <div class="card">
+      <h2><span class="icon">🔞</span> 6. Age Requirements &amp; Minor Protection</h2>
+      <p>
+        Aura is intended for users who are <strong>18 years of age or older</strong>. By using
+        this App, you confirm that you meet this age requirement.
+      </p>
+      <p>
+        If a parent or guardian chooses to use Aura with a minor child, the adult account holder
+        is fully responsible for supervising that use, configuring appropriate safety settings via
+        the Guardian Dashboard, and providing consent on behalf of the child.
+      </p>
+      <div class="highlight">
+        We do <strong>not</strong> knowingly collect personal information directly from minors
+        without verifiable parental consent. If you believe a minor has provided personal
+        information without a guardian's consent, please contact us and we will delete it
+        within <strong>72 hours</strong>.
+      </div>
+      <p>
+        We comply with applicable privacy laws including <strong>GDPR</strong> (EU/UK) and
+        <strong>applicable local data protection regulations</strong> regarding the processing
+        of personal data.
+      </p>
+    </div>
+
+    <!-- 7. Data Sharing -->
+    <div class="card">
+      <h2><span class="icon">🤝</span> 7. Data Sharing</h2>
+      <p>We do <strong>not sell, rent, or trade</strong> any personal data. We share data only with:</p>
+      <table>
+        <thead>
+          <tr><th>Third Party</th><th>Data Shared</th><th>Purpose</th></tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Google Firebase</td>
+            <td>Anonymous analytics, crash reports, optional cloud backup</td>
+            <td>App stability, cross-device sync</td>
+          </tr>
+          <tr>
+            <td>Google Gemini API</td>
+            <td>Anonymised conversation context (capped, no PII)</td>
+            <td>AI response generation</td>
+          </tr>
+        </tbody>
+      </table>
+      <p style="margin-top: 14px;">All third-party services are governed by their own privacy policies.</p>
+    </div>
+
+    <!-- 8. Your Rights & Controls -->
+    <div class="card">
+      <h2><span class="icon">🛡️</span> 8. Your Rights &amp; Controls</h2>
+      <p>As a user, you have the right to:</p>
+      <ul>
+        <li><strong>Access</strong> all stored data via the Guardian Dashboard.</li>
+        <li><strong>Delete</strong> memory facts, session history, and generated images at any time.</li>
+        <li><strong>Correct</strong> your profile information (name, age) via Profile settings.</li>
+        <li><strong>Disable</strong> Aura's memory feature entirely (toggle in Profile settings).</li>
+        <li><strong>Revoke</strong> cloud backup by signing out of your Google Account in-app.</li>
+        <li><strong>Delete all data</strong> by uninstalling the app (on-device data is purged; request Firestore deletion via email below).</li>
+        <li><strong>Port or request deletion</strong> of any cloud-stored data by contacting us.</li>
+        <li><strong>Object</strong> to processing of your personal data where we rely on legitimate interests.</li>
+      </ul>
+      <p>
+        To exercise any of these rights, contact us at
+        <a class="contact-link" href="mailto:privacy@benzveen.com">privacy@benzveen.com</a>.
+        We will respond within <strong>30 days</strong>.
+      </p>
+    </div>
+
+    <!-- 9. Permissions -->
+    <div class="card">
+      <h2><span class="icon">📱</span> 9. App Permissions</h2>
+      <table>
+        <thead>
+          <tr><th>Permission</th><th>Why it is needed</th></tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>RECORD_AUDIO</td>
+            <td>Capture your voice for speech-to-text (processed on-device; audio is never stored or uploaded)</td>
+          </tr>
+          <tr>
+            <td>CAMERA</td>
+            <td>Optional face-detection for eye-tracking animation (frames are processed locally, never saved or transmitted)</td>
+          </tr>
+          <tr>
+            <td>INTERNET</td>
+            <td>Send anonymised conversation context to Gemini API; optional Firebase cloud sync</td>
+          </tr>
+          <tr>
+            <td>WRITE_EXTERNAL_STORAGE / MEDIA_IMAGES</td>
+            <td>Save AI-generated artwork to the device photo library when you tap "Save"</td>
+          </tr>
+          <tr>
+            <td>USE_BIOMETRIC / USE_FINGERPRINT</td>
+            <td>Optional biometric unlock for the Guardian Dashboard</td>
+          </tr>
+          <tr>
+            <td>RECEIVE_BOOT_COMPLETED</td>
+            <td>Restore scheduled session reminders after device reboot</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <!-- 10. Data Retention -->
+    <div class="card">
+      <h2><span class="icon">🗓️</span> 10. Data Retention</h2>
+      <ul>
+        <li><strong>On-device data</strong> is retained until the guardian deletes it or uninstalls the app.</li>
+        <li><strong>Firebase cloud data</strong> is retained until the guardian requests deletion or revokes access.</li>
+        <li><strong>Gemini API</strong> — we do not retain Gemini request/response data on our servers. Refer to Google's data retention policy for their handling.</li>
+        <li><strong>Safety event logs</strong> — category labels only; retained on-device for 90 days, then auto-purged.</li>
+      </ul>
+    </div>
+
+    <!-- 11. Changes to This Policy -->
+    <div class="card">
+      <h2><span class="icon">📝</span> 11. Changes to This Policy</h2>
+      <p>
+        We may update this Privacy Policy from time to time. When we make material changes we will:
+      </p>
+      <ul>
+        <li>Update the <strong>Effective Date</strong> at the top of this document.</li>
+        <li>Show an in-app notification to users on next launch.</li>
+      </ul>
+      <p>
+        Continued use of Aura after changes take effect constitutes acceptance of the updated policy.
+        We encourage all users to review this page periodically.
+      </p>
+    </div>
+
+    <!-- 12. Contact -->
+    <div class="card">
+      <h2><span class="icon">📬</span> 12. Contact Us</h2>
+      <p>
+        If you have any questions, concerns, or requests about this Privacy Policy or the data
+        we hold, please contact us:
+      </p>
+      <br />
+      <p><strong>Developer:</strong> Benzveen Connative</p>
+      <p><strong>App:</strong> Aura – AI Companion</p>
+      <p>
+        <strong>E-mail:</strong>
+        <a class="contact-link" href="mailto:privacy@benzveen.com">privacy@benzveen.com</a>
+      </p>
+      <p>
+        <strong>Privacy Requests:</strong>
+        <a class="contact-link" href="mailto:privacy@benzveen.com">privacy@benzveen.com</a>
+      </p>
+      <div class="highlight">
+        We are committed to responding to all privacy-related inquiries within <strong>30 days</strong>.
+        For urgent matters (e.g. suspected unauthorised access or data breach), we will respond
+        within <strong>72 hours</strong>.
+      </div>
+    </div>
+
+  </div><!-- /.container -->
+
+  <footer>
+    <p>© 2026 Benzveen Connative · Aura AI Companion · All rights reserved</p>
+    <p style="margin-top:6px;">
+      This policy is written to comply with GDPR and applicable data protection regulations.
+      Aura is intended for users aged 18 and above.
+    </p>
+  </footer>
+
+</body>
+</html>
